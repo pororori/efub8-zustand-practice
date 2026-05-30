@@ -1,59 +1,17 @@
-import styled from 'styled-components'
 import useCounterStore from '../store/useCounterStore'
 
-const Wrapper = styled.div`
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-`
-
-const Title = styled.h2`
-  font-size: 1.4rem;
-  color: #333;
-`
-
-const Count = styled.p`
-  font-size: 3rem;
-  font-weight: bold;
-  color: #4a90e2;
-`
-
-const ButtonGroup = styled.div`
-  display: flex;
-  gap: 8px;
-`
-
-const Button = styled.button`
-  padding: 8px 20px;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  cursor: pointer;
-  background-color: ${({ variant }) =>
-    variant === 'increase' ? '#4a90e2' :
-    variant === 'decrease' ? '#e25c5c' :
-    '#aaa'};
-  color: white;
-
-  &:hover {
-    opacity: 0.85;
-  }
-`
-
 function Counter() {
-  const { count, increase, decrease, reset } = useCounterStore()
+  // TODO: useCounterStore에서 count, increase, decrease, reset을 가져오세요
+  const { /* 빈칸 */ } = useCounterStore()
 
   return (
-    <Wrapper>
-      <Title>🔢 Counter</Title>
-      <Count>{count}</Count>
-      <ButtonGroup>
-        <Button variant="increase" onClick={increase}>증가</Button>
-        <Button variant="reset" onClick={reset}>초기화</Button>
-        <Button variant="decrease" onClick={decrease}>감소</Button>
-      </ButtonGroup>
-    </Wrapper>
+    <div>
+      <h2>{count}</h2>
+      {/* TODO: 각 버튼에 맞는 함수를 연결하세요 */}
+      <button onClick={/* 빈칸 */}>증가</button>
+      <button onClick={/* 빈칸 */}>초기화</button>
+      <button onClick={/* 빈칸 */}>감소</button>
+    </div>
   )
 }
 

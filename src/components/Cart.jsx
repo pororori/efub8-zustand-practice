@@ -49,7 +49,8 @@ const Button = styled.button`
 `
 
 function Cart() {
-  const { cartItems, removeItem } = useCartStore()
+  // TODO: useCartStore에서 cartItems, removeItem을 가져오세요
+  const { /* 빈칸 */ } = useCartStore()
 
   return (
     <Wrapper>
@@ -60,7 +61,8 @@ function Cart() {
         cartItems.map((item) => (
           <CartItem key={item.id}>
             <ItemName>{item.name} - {item.price}원</ItemName>
-            <Button onClick={() => removeItem(item.id)}>빼기</Button>
+            {/* TODO: 빼기 버튼 클릭 시 removeItem 함수를 연결하세요 */}
+            <Button onClick={() => /* 빈칸 */}>빼기</Button>
           </CartItem>
         ))
       )}

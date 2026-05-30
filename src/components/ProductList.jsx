@@ -48,9 +48,11 @@ const Button = styled.button`
 `
 
 function ProductList() {
-  const { cartItems, addItem, removeItem } = useCartStore()
+  // TODO: useCartStore에서 cartItems, addItem, removeItem을 가져오세요
+  const { /* 빈칸 */ } = useCartStore()
 
-  const isInCart = (id) => cartItems.some((item) => item.id === id)
+  // TODO: id를 받아서 cartItems에 해당 id가 있는지 확인하는 함수를 작성하세요
+  const isInCart = (id) => /* 빈칸 */
 
   return (
     <Wrapper>
@@ -59,9 +61,9 @@ function ProductList() {
         <ProductItem key={product.id}>
           <ProductName>{product.name} - {product.price}원</ProductName>
           {isInCart(product.id) ? (
-            <Button inCart onClick={() => removeItem(product.id)}>빼기</Button>
+            <Button inCart onClick={() => /* 빈칸 */}>빼기</Button>
           ) : (
-            <Button onClick={() => addItem(product)}>담기</Button>
+            <Button onClick={() => /* 빈칸 */}>담기</Button>
           )}
         </ProductItem>
       ))}
